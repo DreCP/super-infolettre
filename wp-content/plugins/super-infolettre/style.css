@@ -89,6 +89,24 @@
   background-color: #ECC4A6;
 }
 
+.infolettre-success {
+  padding: 16px;
+  margin: 24px 0;
+  background-color: #E3EBDD;
+  color: #193D36;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.infolettre-error {
+  padding: 16px;
+  margin: 24px 0;
+  background-color: #F5DDD7;
+  color: #912F24;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
 @media (max-width: 600px) {
   .infolettre-fields {
     grid-template-columns: 1fr;
