@@ -197,6 +197,23 @@ function infolettre_display() {
 add_action('wp_footer', 'infolettre_display');
 
 /**
+ * Delete stored subscriptions and settings when the plugin is uninstalled.
+ *
+ * @return void
+ */
+function infolettre_uninstall() {
+  global $wpdb;
+
+  $table_name = infolettre_table_name();
+  $wpdb->query("DROP TABLE IF EXISTS $table_name");
+
+  delete_option('infolettre_title');
+  delete_option('infolettre_background');
+  delete_option('infolettre_color');
+}
+register_uninstall_hook(__FILE__, 'infolettre_uninstall');
+
+/**
  * @return string Name of the current site's subscription table.
  */
 function infolettre_table_name() {
