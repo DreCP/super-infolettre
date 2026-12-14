@@ -102,9 +102,9 @@ function infolettre_save_subscription($name, $email) {
   $table_name = infolettre_table_name();
 
   $row = [
-      'name' => $name,
-      'email' => $email,
-      'time' => current_time('mysql'),
+    'name' => $name,
+    'email' => $email,
+    'time' => current_time('mysql'),
   ];
 
   $result = $wpdb->insert($table_name, $row);
@@ -217,8 +217,8 @@ register_uninstall_hook(__FILE__, 'infolettre_uninstall');
  * @return string Name of the current site's subscription table.
  */
 function infolettre_table_name() {
-    global $wpdb;
-    return $wpdb->prefix . 'infolettre';
+  global $wpdb;
+  return $wpdb->prefix . 'infolettre';
 }
 
 /**

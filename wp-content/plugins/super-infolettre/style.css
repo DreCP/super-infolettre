@@ -36,12 +36,6 @@
   line-height: 1.2;
 }
 
-.infolettre-description {
-  max-width: 540px;
-  margin: 0 auto 32px;
-  line-height: 1.7;
-}
-
 .infolettre-fields {
   display: grid;
   grid-template-columns: 1fr 1fr;
