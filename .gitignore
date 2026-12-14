@@ -1,0 +1,4 @@
+/wp-content/*
+!/wp-content/plugins/
+/wp-content/plugins/*
+!/wp-content/plugins/super-infolettre/
